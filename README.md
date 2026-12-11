@@ -93,7 +93,18 @@ src/         the programs: vectorize.py (plans), facade.py, stairs.py, sheet.py 
              walls_model.py + walls_data.py (AI model), ifc_export.py, render_dxf.py,
              build_nb.py / build_train_nb.py (rebuild the notebooks from the programs)
 docs/        user guide, outputs, annotation guide, training guide
+data/        CATALOG.md: the list of drawings we work with (no images: those stay in the team's private Drive)
 ```
+
+## Working together
+
+- **Drawings**: scans, hand-traced masks and results go in the team's private Google Drive folder
+  `Reconstructa_data/` (`scans/`, `masks/`, `results/`). Each drawing gets a row in [data/CATALOG.md](data/CATALOG.md):
+  source, scale, style, whether it can be public, and who traced its mask.
+- **Something went wrong on a drawing?** Open an issue (*Issues → New issue → "A drawing did not come out right"*)
+  with a screenshot of the check or trust image. Ideas go in *"Idea or request"*.
+- **Hand-traced masks** are the most useful contribution: they give real accuracy numbers for the AI and the
+  ground truth for the trust score. See [docs/ANNOTATION_GUIDE.md](docs/ANNOTATION_GUIDE.md).
 
 To change the programs: edit `src/*.py`, then rebuild the notebooks.
 ```
