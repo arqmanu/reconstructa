@@ -12,7 +12,7 @@ How to add a drawing:
 
 | Drawing (file name) | Type | Source (archive, URL, owner) | Year | Scale | Style notes | Can be public? | Mask by | Notes |
 |---|---|---|---|---|---|---|---|---|
-| *example:* `abbey_santantimo_plan.jpg` | plan | Soprintendenza di Siena, via online catalogue | — | 1:100? | thin faint lines | yes | — | AI finds cloister, rule finds nothing |
+| *example:* `abbey_santantimo_plan.jpg` | plan | Image found online (title block: Soprintendenza ai Monumenti e alle Gallerie di Siena). Exact URL to be recorded | — | 1:100? | thin faint lines, grey paper | yes (online source) | — | AI finds cloister and north wing; rule finds nothing |
 
 Columns:
 - **Type**: plan, facade, section, roof, sheet with several drawings.
