@@ -28,7 +28,7 @@ Run the cells **in order** with ▶. Steps 1 and 2 only once per session; for an
 If Colab disconnects or gives you a new machine, start again from Step 1.
 
 **The AI model** is one file, `best.pt` (about 30 MB), made by the notebook *Reconstructa_train_walls*. Step 2
-downloads it by itself from the project's GitHub page (or you upload your own, or fetch it from your Google Drive,
+downloads it by itself from the project's GitHub repository (or you upload your own, or fetch it from your Google Drive,
 or work without it). Without the AI model everything still works, with the thickness rule. No GPU is needed:
 with the AI it takes about a minute more per plan.
 
@@ -69,14 +69,14 @@ cells = [
 ] + [cc(f"%%writefile {n}.py\n" + src[n], False) for n in MODULES] + [
     md("""## Step 2 · Install the tools and load the AI model
 Choose where the AI model comes from, then click ▶ (about 30 seconds):
-- `download from GitHub`: the latest model published at github.com/arqmanu/reconstructa (nothing to do).
+- `download from GitHub`: the model published in github.com/arqmanu/reconstructa, folder `models/` (nothing to do).
 - `upload best.pt`: a **Choose files** button appears; pick a file `best.pt` on your computer (for example one you trained).
 - `from my Google Drive`: allow access to your Drive; the file must be at `Reconstructa_walls/model/best.pt`
   (that is where the training notebook saves it).
 - `no AI`: walls are found with the thickness rule only. Nothing to upload, no Drive."""),
     cc("""#@title Install (click ▶)
 AI_MODEL_FROM = 'download from GitHub'  #@param ['download from GitHub', 'upload best.pt', 'from my Google Drive', 'no AI']
-MODEL_URL = 'https://github.com/arqmanu/reconstructa/releases/latest/download/best.pt'
+MODEL_URL = 'https://github.com/arqmanu/reconstructa/raw/main/models/best.pt'
 !apt-get -qq update > /dev/null && apt-get -qq install -y tesseract-ocr tesseract-ocr-spa poppler-utils > /dev/null && echo 'Text reader and PDF tools installed.'
 import os, shutil, subprocess
 AI_MODEL = None

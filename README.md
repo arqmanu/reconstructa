@@ -92,6 +92,7 @@ notebooks/   the two Colab notebooks (built from src/, do not edit by hand)
 src/         the programs: vectorize.py (plans), facade.py, stairs.py, sheet.py (title block),
              walls_model.py + walls_data.py (AI model), ifc_export.py, render_dxf.py,
              build_nb.py / build_train_nb.py (rebuild the notebooks from the programs)
+models/      best.pt: the AI wall model (see models/README.md for its scores and licence)
 docs/        user guide, outputs, annotation guide, training guide
 data/        CATALOG.md: the list of drawings we work with (no images: those stay in the team's private Drive)
 ```
@@ -112,8 +113,8 @@ cd src
 python3 build_nb.py ../notebooks/Reconstructa_AI.ipynb
 python3 build_train_nb.py ../notebooks/Reconstructa_train_walls.ipynb
 ```
-The AI model file `best.pt` is not in the code. It is attached to the **Releases** of this repository, and the main
-notebook downloads the latest one. How to publish a new model: [docs/TRAINING.md](docs/TRAINING.md).
+The AI model is the file [`models/best.pt`](models/) (31 MB); the main notebook downloads it from there.
+How to publish a new model: [docs/TRAINING.md](docs/TRAINING.md).
 
 ---
 

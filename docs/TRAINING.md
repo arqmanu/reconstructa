@@ -31,10 +31,10 @@ These numbers come from held-out CubiCasa plans aged like old scans, **not from 
 pixel-exact, so a wall drawn 1–2 px thicker lowers it even when the wall itself is right.
 
 ## Publishing a new model for everyone
-The main notebook downloads `best.pt` from the latest **Release** of this repository. To publish a better model:
+The main notebook downloads `models/best.pt` from this repository. To publish a better model:
 1. Download `Reconstructa_walls/model/best.pt` from your Drive.
-2. On GitHub: *Releases → Draft a new release*. Create a new tag (for example `model-v2`), attach `best.pt`
-   (keep that exact file name), and write in the notes what changed and its scores.
-3. Publish. From then on, the main notebook uses it.
+2. Replace `models/best.pt` with it (on GitHub: open the `models` folder → *Add file → Upload files*; keep the exact
+   file name `best.pt`), and add a line to `models/README.md` with the date, what changed and its scores.
+3. Commit. From then on, the main notebook uses it. Older versions stay in the history of the file.
 
 Keep the licence note: a model trained on CubiCasa5K is CC BY-NC-SA 4.0 (non-commercial, share-alike).
