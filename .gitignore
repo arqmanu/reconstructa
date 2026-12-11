@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pt
+*.ckpt
+.ipynb_checkpoints/
+# never commit drawings or results
+*.pdf
+result*
+work*.png
